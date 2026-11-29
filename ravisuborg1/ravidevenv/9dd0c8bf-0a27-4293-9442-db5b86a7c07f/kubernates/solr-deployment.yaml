@@ -17,7 +17,7 @@ spec:
     spec:
       initContainers:
         - name: fix-permissions
-          image: ravi8881/85c8a741-63c7-438b-8abe-9fe23efa41e5-ravisuborg1-ravidevenv-9dd0c8bf-0a27-4293-9442-db5b86a7c07f:20.0.5
+          image: ravi8881/85c8a741-63c7-438b-8abe-9fe23efa41e5-ravisuborg1-ravidevenv-9dd0c8bf-0a27-4293-9442-db5b86a7c07f:20.0.7
           command: 
             - sh
             - '-c'
@@ -37,7 +37,7 @@ spec:
 
       containers:
         - name: solr-5a387236-59a7-4f33-bba3-a2c3572e686c
-          image: ravi8881/85c8a741-63c7-438b-8abe-9fe23efa41e5-ravisuborg1-ravidevenv-9dd0c8bf-0a27-4293-9442-db5b86a7c07f:20.0.5
+          image: ravi8881/85c8a741-63c7-438b-8abe-9fe23efa41e5-ravisuborg1-ravidevenv-9dd0c8bf-0a27-4293-9442-db5b86a7c07f:20.0.7
           ports:
             - containerPort: 8983
           env:
