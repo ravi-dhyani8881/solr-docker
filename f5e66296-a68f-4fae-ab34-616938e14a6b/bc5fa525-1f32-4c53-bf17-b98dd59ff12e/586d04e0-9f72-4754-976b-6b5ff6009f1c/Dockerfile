@@ -3,7 +3,7 @@ FROM solr:9.8.1
 
 USER root
 # Set your custom Solr home
-ENV SOLR_HOME=/data/586d04e0-9f72-4754-976b-6b5ff6009f1c/05c28df0-9061-47eb-a66c-c9795183ea78
+ENV SOLR_HOME=/data/586d04e0-9f72-4754-976b-6b5ff6009f1c/883a8416-f3dc-41af-bd8c-6588faba0a7d
 
 COPY --chown=solr:solr scripts /opt/docker-solr/scripts
 COPY --chown=solr:solr bankrule /var/solr/data/bankrule
