@@ -1,20 +1,20 @@
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
-  name: solr-ingress-d02d44df-0d42-457a-85f4-9628e81f3852
+  name: solr-ingress-05c28df0-9061-47eb-a66c-c9795183ea78
   namespace: 2e49f282-85d5-4866-af7d-8133a75e6769
   labels:
-    app: solr-d02d44df-0d42-457a-85f4-9628e81f3852
+    app: solr-05c28df0-9061-47eb-a66c-c9795183ea78
 spec:
   ingressClassName: nginx
   rules:
-    - host: bankrule-uuq0ns.wpgmep.us-east-2.febe.kbs
+    - host: bankrule-74x77w.em11ny.us-east-2.febe.kbs
       http:
         paths:
           - path: /solr/
             pathType: Prefix
             backend:
               service:
-                name: solr-service-d02d44df-0d42-457a-85f4-9628e81f3852
+                name: solr-service-05c28df0-9061-47eb-a66c-c9795183ea78
                 port:
                   number: 80
