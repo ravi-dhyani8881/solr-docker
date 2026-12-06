@@ -1,30 +1,30 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: solr-deployment-01a49cff-0bf5-4ef8-8b62-696169631510
+  name: solr-deployment-60756a31-2c15-4084-a3fa-c4fe011a9b59
   namespace: 2e49f282-85d5-4866-af7d-8133a75e6769
   labels:
-    app: solr-01a49cff-0bf5-4ef8-8b62-696169631510
+    app: solr-60756a31-2c15-4084-a3fa-c4fe011a9b59
 spec:
   replicas: 1
   selector:
     matchLabels:
-      app: solr-01a49cff-0bf5-4ef8-8b62-696169631510
+      app: solr-60756a31-2c15-4084-a3fa-c4fe011a9b59
   template:
     metadata:
       labels:
-        app: solr-01a49cff-0bf5-4ef8-8b62-696169631510
+        app: solr-60756a31-2c15-4084-a3fa-c4fe011a9b59
     spec:
       initContainers:
         - name: fix-permissions
-          image: ravi8881/2e49f282-85d5-4866-af7d-8133a75e6769-f5e66296-a68f-4fae-ab34-616938e14a6b-bc5fa525-1f32-4c53-bf17-b98dd59ff12e-e6dff08c-db08-4a9b-bad3-2daf13f482db:1.0.0
+          image: ravi8881/2e49f282-85d5-4866-af7d-8133a75e6769-f5e66296-a68f-4fae-ab34-616938e14a6b-bc5fa525-1f32-4c53-bf17-b98dd59ff12e-e6dff08c-db08-4a9b-bad3-2daf13f482db:2.0.0
           command: 
             - sh
             - '-c'
             - |
               echo "Copying initial Solr data from image to PVC..."
-              mkdir -p /data/e6dff08c-db08-4a9b-bad3-2daf13f482db/01a49cff-0bf5-4ef8-8b62-696169631510 /data/e6dff08c-db08-4a9b-bad3-2daf13f482db/data
-              cp -R /var/solr/data/* /data/e6dff08c-db08-4a9b-bad3-2daf13f482db/01a49cff-0bf5-4ef8-8b62-696169631510 || true
+              mkdir -p /data/e6dff08c-db08-4a9b-bad3-2daf13f482db/60756a31-2c15-4084-a3fa-c4fe011a9b59 /data/e6dff08c-db08-4a9b-bad3-2daf13f482db/data
+              cp -R /var/solr/data/* /data/e6dff08c-db08-4a9b-bad3-2daf13f482db/60756a31-2c15-4084-a3fa-c4fe011a9b59 || true
               cp -R /var/solr/move/* /data/e6dff08c-db08-4a9b-bad3-2daf13f482db/data || true
               chown -R 8983:8983 /data
               chmod -R 777 /data
@@ -36,8 +36,8 @@ spec:
             runAsUser: 0 # Run as root to change ownership
 
       containers:
-        - name: solr-01a49cff-0bf5-4ef8-8b62-696169631510
-          image: ravi8881/2e49f282-85d5-4866-af7d-8133a75e6769-f5e66296-a68f-4fae-ab34-616938e14a6b-bc5fa525-1f32-4c53-bf17-b98dd59ff12e-e6dff08c-db08-4a9b-bad3-2daf13f482db:1.0.0
+        - name: solr-60756a31-2c15-4084-a3fa-c4fe011a9b59
+          image: ravi8881/2e49f282-85d5-4866-af7d-8133a75e6769-f5e66296-a68f-4fae-ab34-616938e14a6b-bc5fa525-1f32-4c53-bf17-b98dd59ff12e-e6dff08c-db08-4a9b-bad3-2daf13f482db:2.0.0
           ports:
             - containerPort: 8983
           env:
