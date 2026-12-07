@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: PersistentVolume
+metadata:
+  name: 7a04345b-dc7f-41db-adfd-ed1d4916314d
+spec:
+  capacity:
+    storage: 5Gi # The size of the volume
+  accessModes:
+    - ReadWriteOnce # This volume can be mounted as read-write by a single node
+  hostPath:
+    path: "/Users/ravi.dhyani/Desktop/mine/git/pvc" # This is the path on the host node
