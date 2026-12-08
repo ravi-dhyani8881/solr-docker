@@ -3,7 +3,7 @@ FROM solr:9.8.1
 
 USER root
 # Set your custom Solr home
-ENV SOLR_HOME=/data/7a04345b-dc7f-41db-adfd-ed1d4916314d/34cec8c0-09a2-4850-8750-58e32e3adc62
+ENV SOLR_HOME=/data/7a04345b-dc7f-41db-adfd-ed1d4916314d/aa7ee6e2-c4ff-442c-a025-5fb0c4f30ede
 
 COPY --chown=solr:solr scripts /opt/docker-solr/scripts
 COPY --chown=solr:solr content /var/solr/data/content
