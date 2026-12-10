@@ -64,6 +64,10 @@
 
   <field name="contentId" type="string" indexed="true" stored="true"/>
 
+    <field name="createdAt" type="pdate" indexed="true" stored="true" default="NOW"/>
+
+  <field name="updateAt" type="pdate" indexed="true" stored="true"/>
+
 
   <field name="_version_" type="plong" indexed="true" stored="true"/>
 
