@@ -58,6 +58,8 @@
 
 
 
+  <field name="ratting" type="string" indexed="true" stored="true"/>
+
   <field name="contentId" type="string" indexed="true" stored="true"/>
 
   <field name="userId" type="string" indexed="true" stored="true"/>
