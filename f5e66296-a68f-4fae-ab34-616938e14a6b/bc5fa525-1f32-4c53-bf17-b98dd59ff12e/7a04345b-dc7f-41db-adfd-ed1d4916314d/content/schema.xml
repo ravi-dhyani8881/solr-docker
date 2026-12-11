@@ -58,6 +58,8 @@
 
 
 
+  <field name="userId" type="string" indexed="true" stored="true"/>
+
   <field name="contentdesc" type="string" indexed="true" stored="true"/>
 
     <field name="createdAt" type="pdate" indexed="true" stored="true" default="NOW"/>
