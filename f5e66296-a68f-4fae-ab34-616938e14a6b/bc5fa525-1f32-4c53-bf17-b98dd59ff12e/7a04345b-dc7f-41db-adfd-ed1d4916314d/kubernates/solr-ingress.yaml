@@ -1,20 +1,20 @@
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
-  name: solr-ingress-a79a4b84-4861-4911-b1e1-7e623853b2d7
+  name: solr-ingress-461550a1-3cbe-4396-be3d-a797a6cc0e37
   namespace: 2e49f282-85d5-4866-af7d-8133a75e6769
   labels:
-    app: solr-a79a4b84-4861-4911-b1e1-7e623853b2d7
+    app: solr-461550a1-3cbe-4396-be3d-a797a6cc0e37
 spec:
   ingressClassName: nginx
   rules:
-    - host: rattingdemo-0tvpeo.8kqyh0.us-east-2.febe.kbs
+    - host: rattingdemo-ue73hs.qm3rx4.us-east-2.febe.kbs
       http:
         paths:
           - path: /solr/
             pathType: Prefix
             backend:
               service:
-                name: solr-service-a79a4b84-4861-4911-b1e1-7e623853b2d7
+                name: solr-service-461550a1-3cbe-4396-be3d-a797a6cc0e37
                 port:
                   number: 80
