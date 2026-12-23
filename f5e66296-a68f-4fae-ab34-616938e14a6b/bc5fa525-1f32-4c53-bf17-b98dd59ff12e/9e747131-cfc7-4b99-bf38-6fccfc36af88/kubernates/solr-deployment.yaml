@@ -1,30 +1,30 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: solr-deployment-bcc4232d-f0a7-4870-983f-41faa8c9dfc3
+  name: solr-deployment-cae52857-2bc4-4ce0-b589-b9e4c8638e3d
   namespace: 2e49f282-85d5-4866-af7d-8133a75e6769
   labels:
-    app: solr-bcc4232d-f0a7-4870-983f-41faa8c9dfc3
+    app: solr-cae52857-2bc4-4ce0-b589-b9e4c8638e3d
 spec:
   replicas: 1
   selector:
     matchLabels:
-      app: solr-bcc4232d-f0a7-4870-983f-41faa8c9dfc3
+      app: solr-cae52857-2bc4-4ce0-b589-b9e4c8638e3d
   template:
     metadata:
       labels:
-        app: solr-bcc4232d-f0a7-4870-983f-41faa8c9dfc3
+        app: solr-cae52857-2bc4-4ce0-b589-b9e4c8638e3d
     spec:
       initContainers:
         - name: fix-permissions
-          image: ravi8881/2e49f282-85d5-4866-af7d-8133a75e6769-f5e66296-a68f-4fae-ab34-616938e14a6b-bc5fa525-1f32-4c53-bf17-b98dd59ff12e-9e747131-cfc7-4b99-bf38-6fccfc36af88:35.0.0
+          image: ravi8881/2e49f282-85d5-4866-af7d-8133a75e6769-f5e66296-a68f-4fae-ab34-616938e14a6b-bc5fa525-1f32-4c53-bf17-b98dd59ff12e-9e747131-cfc7-4b99-bf38-6fccfc36af88:37.0.0
           command: 
             - sh
             - '-c'
             - |
               echo "Copying initial Solr data from image to PVC..."
-              mkdir -p /data/9e747131-cfc7-4b99-bf38-6fccfc36af88/bcc4232d-f0a7-4870-983f-41faa8c9dfc3 /data/9e747131-cfc7-4b99-bf38-6fccfc36af88/data
-              cp -R /var/solr/data/* /data/9e747131-cfc7-4b99-bf38-6fccfc36af88/bcc4232d-f0a7-4870-983f-41faa8c9dfc3 || true
+              mkdir -p /data/9e747131-cfc7-4b99-bf38-6fccfc36af88/cae52857-2bc4-4ce0-b589-b9e4c8638e3d /data/9e747131-cfc7-4b99-bf38-6fccfc36af88/data
+              cp -R /var/solr/data/* /data/9e747131-cfc7-4b99-bf38-6fccfc36af88/cae52857-2bc4-4ce0-b589-b9e4c8638e3d || true
               cp -R /var/solr/move/* /data/9e747131-cfc7-4b99-bf38-6fccfc36af88/data || true
               chown -R 8983:8983 /data
               chmod -R 777 /data
@@ -36,8 +36,8 @@ spec:
             runAsUser: 0 # Run as root to change ownership
 
       containers:
-        - name: solr-bcc4232d-f0a7-4870-983f-41faa8c9dfc3
-          image: ravi8881/2e49f282-85d5-4866-af7d-8133a75e6769-f5e66296-a68f-4fae-ab34-616938e14a6b-bc5fa525-1f32-4c53-bf17-b98dd59ff12e-9e747131-cfc7-4b99-bf38-6fccfc36af88:35.0.0
+        - name: solr-cae52857-2bc4-4ce0-b589-b9e4c8638e3d
+          image: ravi8881/2e49f282-85d5-4866-af7d-8133a75e6769-f5e66296-a68f-4fae-ab34-616938e14a6b-bc5fa525-1f32-4c53-bf17-b98dd59ff12e-9e747131-cfc7-4b99-bf38-6fccfc36af88:37.0.0
           ports:
             - containerPort: 8983
           env:
