@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: solr-service-bcc4232d-f0a7-4870-983f-41faa8c9dfc3
+  namespace: 2e49f282-85d5-4866-af7d-8133a75e6769
+  labels:
+    app: solr-bcc4232d-f0a7-4870-983f-41faa8c9dfc3
+spec:
+  selector:
+    app: solr-bcc4232d-f0a7-4870-983f-41faa8c9dfc3
+  ports:
+    - port: 80
+      targetPort: 8983
+      protocol: TCP
+  type: ClusterIP
