@@ -3,7 +3,7 @@ FROM solr:9.8.1
 
 USER root
 # Set your custom Solr home
-ENV SOLR_HOME=/data/7a04345b-dc7f-41db-adfd-ed1d4916314d/ca18aead-7bcf-400b-8c2e-82ffb35ec464
+ENV SOLR_HOME=/data/7a04345b-dc7f-41db-adfd-ed1d4916314d/c06a6595-a299-499b-ae8b-80c33d03df09
 
 COPY --chown=solr:solr scripts /opt/docker-solr/scripts
 COPY --chown=solr:solr content /var/solr/data/content
@@ -20,6 +20,8 @@ COPY --chown=solr:solr dislike /var/solr/data/dislike
 RUN mkdir -p /var/solr/move/dislike
 COPY --chown=solr:solr reply /var/solr/data/reply
 RUN mkdir -p /var/solr/move/reply
+COPY --chown=solr:solr ravi /var/solr/data/ravi
+RUN mkdir -p /var/solr/move/ravi
     
     RUN chmod -R 0777 /var/solr/data && \
     chmod -R 0777 /var/solr/move && \
