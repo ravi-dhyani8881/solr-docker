@@ -1,11 +1,11 @@
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
-  name: solr-ingress-49ea9463-f666-41f3-9399-c22e6ba49317
+  name: solr-ingress-ded80599-e1f7-4cb8-b9e2-5811414063fc
   namespace: 2e49f282-85d5-4866-af7d-8133a75e6769
   labels:
-    app: solr-49ea9463-f666-41f3-9399-c22e6ba49317
-    version-id: 49ea9463-f666-41f3-9399-c22e6ba49317
+    app: solr-ded80599-e1f7-4cb8-b9e2-5811414063fc
+    version-id: ded80599-e1f7-4cb8-b9e2-5811414063fc
   annotations:
     nginx.ingress.kubernetes.io/use-regex: "true"
     nginx.ingress.kubernetes.io/rewrite-target: /solr/$2
@@ -15,10 +15,10 @@ spec:
     - host: api.febecloud.com
       http:
         paths:
-          - path: /49ea9463-f666-41f3-9399-c22e6ba49317/solr(/|$)(.*)
+          - path: /ded80599-e1f7-4cb8-b9e2-5811414063fc/solr(/|$)(.*)
             pathType: ImplementationSpecific
             backend:
               service:
-                name: solr-service-49ea9463-f666-41f3-9399-c22e6ba49317
+                name: solr-service-ded80599-e1f7-4cb8-b9e2-5811414063fc
                 port:
                   number: 80
