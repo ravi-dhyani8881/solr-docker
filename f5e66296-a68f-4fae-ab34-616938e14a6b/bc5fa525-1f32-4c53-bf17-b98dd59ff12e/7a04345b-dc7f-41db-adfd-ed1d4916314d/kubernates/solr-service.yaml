@@ -1,13 +1,13 @@
 apiVersion: v1
 kind: Service
 metadata:
-  name: solr-service-8d524267-9577-41d5-9415-e4006d399565
+  name: solr-service-3706be50-3f73-4cab-93bf-41d44682325b
   namespace: 2e49f282-85d5-4866-af7d-8133a75e6769
   labels:
-    app: solr-8d524267-9577-41d5-9415-e4006d399565
+    app: solr-3706be50-3f73-4cab-93bf-41d44682325b
 spec:
   selector:
-    app: solr-8d524267-9577-41d5-9415-e4006d399565
+    app: solr-3706be50-3f73-4cab-93bf-41d44682325b
   ports:
     - port: 80
       targetPort: 8983
